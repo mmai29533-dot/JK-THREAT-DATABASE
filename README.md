@@ -1,0 +1,6 @@
+# JK THREAT DATABASE
+Derived SHA-256 list from Droidware Android Malware Dataset V2, https://data.mendeley.com/datasets/x7sb4g2kkv/2 . Attribution: Droidware dataset authors (see original record). Source license: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Changes: select Label 1, normalize, discard invalid hashes, sort and deduplicate. No APK files included. A match is a dataset indicator, not definitive proof; no match is not proof of safety.
+
+Upload all files including hidden .github/workflows/update.yml to main. Manifest: https://raw.githubusercontent.com/mmai29533-dot/JK-THREAT-DATABASE/main/manifest.json
+
+Daily workflow verifies the published database; it does NOT fetch new upstream data. No verified automatically updated licensed feed is configured. To publish a reviewed new CSV with the same schema and confirmed label semantics and redistribution rights, run `python update.py --csv path/to/new.csv`, review changes and commit hashes.txt and manifest.json together. The version increases only when content changes. Keep source attribution current. No Firebase changes. SHA-256 checks consistency, not publisher authenticity; signed manifests are not implemented. Android client integration is separate.
